@@ -1,0 +1,29 @@
+Spearman über die Projekte (Vorsprung gegen MAE der Median-Baseline bzw. Streuung):
+  deepseek Count  n=16  gegen MAE Median: rho=+0.71 p=0.0019  gegen Streuung: rho=+0.61 p=0.0129
+  deepseek Scale  n=16  gegen MAE Median: rho=+0.57 p=0.0202  gegen Streuung: rho=+0.49 p=0.0550
+  deepseek ohne   n=16  gegen MAE Median: rho=+0.84 p=0.0001  gegen Streuung: rho=+0.81 p=0.0001
+  gemini   Count  n=16  gegen MAE Median: rho=+0.75 p=0.0008  gegen Streuung: rho=+0.59 p=0.0159
+  gemini   Scale  n=16  gegen MAE Median: rho=+0.04 p=0.8968  gegen Streuung: rho=+0.00 p=1.0000
+  gemini   ohne   n=16  gegen MAE Median: rho=+0.85 p=0.0000  gegen Streuung: rho=+0.81 p=0.0001
+  kimi     ohne   n=15  gegen MAE Median: rho=+0.90 p=0.0000  gegen Streuung: rho=+0.91 p=0.0000
+  openai   Count  n=16  gegen MAE Median: rho=+0.69 p=0.0030  gegen Streuung: rho=+0.54 p=0.0326
+  openai   Scale  n=16  gegen MAE Median: rho=+0.09 p=0.7288  gegen Streuung: rho=+0.10 p=0.7207
+  openai   ohne   n=16  gegen MAE Median: rho=+0.85 p=0.0000  gegen Streuung: rho=+0.81 p=0.0001
+
+DeepSeek V3.2 ohne Beispiele je Projekt, sortiert nach MAE der Median-Baseline:
+  bamboo                 Median    2  Std  2.58  Werte  9 | MAE Median  0.75  LLM  1.85  Vorsprung -1.10  *
+  duracloud              Median    1  Std  2.42  Werte  9 | MAE Median  0.81  LLM  2.49  Vorsprung -1.69  *
+  talendesb              Median    2  Std  1.55  Werte  7 | MAE Median  0.91  LLM  2.90  Vorsprung -1.99  *
+  usergrid               Median    3  Std  1.30  Werte  5 | MAE Median  1.16  LLM  2.30  Vorsprung -1.13  *
+  mesos                  Median    3  Std  2.73  Werte 10 | MAE Median  1.22  LLM  1.59  Vorsprung -0.37  *
+  appceleratorstudio     Median    5  Std  3.93  Werte 10 | MAE Median  1.30  LLM  1.84  Vorsprung -0.53  *
+  springxd               Median    3  Std  3.68  Werte 20 | MAE Median  1.72  LLM  2.02  Vorsprung -0.31  *
+  titanium               Median    5  Std  5.81  Werte 19 | MAE Median  2.04  LLM  2.14  Vorsprung -0.10
+  jirasoftware_filtered  Median    5  Std  4.18  Werte  7 | MAE Median  2.23  LLM  1.83  Vorsprung +0.40
+  mule                   Median    5  Std  3.69  Werte  8 | MAE Median  2.47  LLM  2.19  Vorsprung +0.28
+  talenddataquality      Median    5  Std  5.27  Werte 12 | MAE Median  3.30  LLM  2.69  Vorsprung +0.61  *
+  mulestudio             Median    5  Std  4.50  Werte  8 | MAE Median  3.58  LLM  3.70  Vorsprung -0.12
+  aptanastudio           Median    8  Std  6.11  Werte 10 | MAE Median  3.61  LLM  3.95  Vorsprung -0.34
+  clover                 Median    3  Std  6.45  Werte  9 | MAE Median  3.75  LLM  3.52  Vorsprung +0.23
+  datamanagement         Median    4  Std 18.13  Werte 71 | MAE Median  6.13  LLM  5.64  Vorsprung +0.49  *
+  moodle                 Median    8  Std 23.11  Werte 16 | MAE Median  6.48  LLM  5.15  Vorsprung +1.34  *

@@ -1,0 +1,29 @@
+Projekt              Med(tr)    MAE Med(tr+val)    MAE Tawosi Med | FastText  GPT2SP   SBERT (Khan) |  GPT2SP Deep-SE (Tawosi)
+appceleratorstudio         5   1.30           5   1.30       1.30 |     1.44    1.13    3.58        |    1.53    1.42
+aptanastudio               8   3.61           8   3.61       3.61 |     3.47    2.25    5.83        |    3.52    4.14
+bamboo                     2   0.75           2   0.75       0.75 |     0.84    0.61    0.81        |    0.77    0.81
+clover                     3   3.75           2   3.64       3.71 |     3.70    2.25    3.83        |    3.76    3.39
+datamanagement             4   6.19           4   6.19       6.19 |     5.89    3.81    7.05        |    5.39    5.86
+duracloud                  1   0.81           1   0.81       0.82 |     0.71    0.57    0.81        |    0.80    0.82
+jirasoftware               5   2.23           3   1.52       2.31 |     1.75    1.30    2.39        |    1.57    1.70
+mesos                      3   1.22           3   1.22       1.22 |     1.10    0.89    1.54        |    1.21    1.12
+moodle                     8   6.48           8   6.48       6.59 |     7.29    5.35    5.92        |    8.38    7.89
+mule                       5   2.47           5   2.47       2.47 |     2.45    1.73    3.37        |    2.61    2.59
+mulestudio                 5   3.58           5   3.58       3.66 |     3.61    1.56    5.62        |    3.70    3.67
+springxd                   3   1.72           3   1.72       1.71 |     1.68    1.22    2.08        |    1.78    1.70
+talenddataquality          5   3.30           5   3.30       3.31 |     3.34    1.78    2.34        |    3.65    3.61
+talendesb                  2   0.91           2   0.91       0.92 |     0.81    0.45    1.00        |    0.86    0.90
+titanium                   5   2.04           5   2.04       2.04 |     2.21    2.09    3.86        |    2.35    2.09
+usergrid                   3   1.16           3   1.16       1.15 |     1.18    0.49    1.69        |    1.19    1.18
+
+Mittel über 16 Projekte:
+  Median-Baseline selbst berechnet: Training 2.59, Training+Validierung 2.54; Median bei Tawosi 2.61
+  FastText-SVM (Khan)          MAE 2.59, genauer als die Median-Baseline (Training) in 9 von 16
+  GPT2SP (Khan)                MAE 1.72, genauer als die Median-Baseline (Training) in 15 von 16
+  SBERT-Regression (Khan)      MAE 3.23, genauer als die Median-Baseline (Training) in 2 von 16
+  GPT2SP korrigiert (Tawosi)   MAE 2.69, genauer als Tawosis Median-Baseline in 6 von 16
+  Deep-SE (Tawosi)             MAE 2.68, genauer als Tawosis Median-Baseline in 6 von 16
+  SBERT-Regression (Repo 07/2026) MAE 2.80, genauer als die Median-Baseline (Training) in 4 von 16
+  GPT2SP bei Khan niedriger als korrigiert bei Tawosi in 16 von 16; Verhältnis Khan/Tawosi 0.41 bis 0.89
+  Original/korrigiert bei Tawosi: 0.49 bis 0.60 (Fehlerformel im Code ergibt etwa 1/1,8 = 0,56)
+  GPT2SP im Original laut Tawosi Tab. III (nur 13 Projekte lesbar): 1.42

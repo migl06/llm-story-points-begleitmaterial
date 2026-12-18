@@ -1,0 +1,185 @@
+KEINE TESTMARKIERUNG results/RQ1_ZeroShot_Direct/kimi/jirasoftware_kimi_ZeroShot.csv
+fehlende Vorhersagen (Testtickets): {('ohne', 'deepseek'): 3}
+
+Bed.  LLM       Proj  MAE LLM  MAE Med  besser sig.bess sig.schl delta Md p 16 Proj
+Count deepseek    16     2.50     2.59    9/16        6        3   -0.090    0.4332
+Scale deepseek    16     2.98     2.59    4/16        1        6    0.059    0.0386
+ohne  deepseek    16     2.86     2.59    6/16        3        7    0.087    0.3484
+Count gemini      16     3.24     2.60    4/16        0        9    0.149    0.0052
+Scale gemini      16     4.72     2.54    1/16        0       15    0.387    0.0001
+ohne  gemini      16     3.58     2.60    2/16        1        8    0.169    0.0017
+ohne  kimi        15     3.17     2.62    5/15        3        7    0.115    0.1205
+Count openai      16     2.83     2.59    5/16        3        5    0.004    0.1591
+Scale openai      16     3.93     2.56    1/16        0       10    0.222    0.0002
+ohne  openai      16     3.36     2.60    4/16        1        8    0.124    0.0214
+
+Je Projekt (MAE LLM / MAE Median, p nach Holm, delta):
+-- deepseek Count
+   appceleratorstudio      584   1.86   1.30  p=0.0000* d=+0.155
+   aptanastudio            166   3.67   3.61  p=1.0000  d=-0.079
+   bamboo                  105   1.20   0.75  p=0.0001* d=+0.324
+   clover                   77   3.19   3.75  p=0.0032* d=-0.171
+   datamanagement          934   5.93   6.19  p=0.0006* d=-0.101
+   duracloud               134   0.96   0.81  p=0.8789  d=+0.139
+   jirasoftware_filtered    65   1.72   2.23  p=0.0957  d=-0.263
+   mesos                   336   0.96   1.22  p=0.0006* d=-0.150
+   moodle                  234   5.55   6.48  p=0.0006* d=-0.276
+   mule                    178   2.18   2.47  p=0.2126  d=-0.132
+   mulestudio              147   3.56   3.58  p=0.9118  d=+0.006
+   springxd                706   1.44   1.72  p=0.0000* d=-0.114
+   talenddataquality       277   2.73   3.30  p=0.0004* d=-0.233
+   talendesb               174   1.33   0.91  p=0.0004* d=+0.247
+   titanium                451   2.07   2.04  p=1.0000  d=+0.012
+   usergrid                 97   1.58   1.16  p=0.1356  d=+0.114
+-- deepseek Scale
+   appceleratorstudio      584   2.46   1.30  p=0.0000* d=+0.181
+   aptanastudio            166   3.39   3.61  p=1.0000  d=-0.088
+   bamboo                  105   1.74   0.75  p=0.0000* d=+0.474
+   clover                   77   2.75   3.75  p=1.0000  d=-0.051
+   datamanagement          934   7.55   6.19  p=0.0000* d=+0.268
+   duracloud               134   1.50   0.81  p=0.0001* d=+0.364
+   jirasoftware_filtered    65   2.48   2.23  p=1.0000  d=-0.067
+   mesos                   336   1.70   1.22  p=0.2693  d=-0.007
+   moodle                  234   5.79   6.48  p=0.0432* d=-0.211
+   mule                    178   2.28   2.47  p=1.0000  d=-0.094
+   mulestudio              147   3.63   3.58  p=1.0000  d=+0.039
+   springxd                706   3.19   1.72  p=0.0000* d=+0.393
+   talenddataquality       277   3.55   3.30  p=0.2916  d=+0.033
+   talendesb               174   1.82   0.91  p=0.0000* d=+0.500
+   titanium                451   2.29   2.04  p=0.0756  d=+0.078
+   usergrid                 97   1.64   1.16  p=0.0673  d=+0.175
+-- deepseek ohne
+   appceleratorstudio      584   1.84   1.30  p=0.0000* d=+0.149
+   aptanastudio            166   3.95   3.61  p=0.7233  d=-0.033
+   bamboo                  105   1.85   0.75  p=0.0000* d=+0.555
+   clover                   77   3.52   3.75  p=1.0000  d=+0.182
+   datamanagement          931   5.64   6.13  p=0.0004* d=-0.011
+   duracloud               134   2.49   0.81  p=0.0000* d=+0.686
+   jirasoftware_filtered    65   1.83   2.23  p=0.2720  d=-0.218
+   mesos                   336   1.59   1.22  p=0.0000* d=+0.168
+   moodle                  234   5.15   6.48  p=0.0000* d=-0.385
+   mule                    178   2.19   2.47  p=0.1011  d=-0.136
+   mulestudio              147   3.70   3.58  p=1.0000  d=+0.003
+   springxd                706   2.02   1.72  p=0.0000* d=+0.185
+   talenddataquality       277   2.69   3.30  p=0.0000* d=-0.272
+   talendesb               174   2.90   0.91  p=0.0000* d=+0.730
+   titanium                451   2.14   2.04  p=0.7233  d=+0.026
+   usergrid                 97   2.30   1.16  p=0.0000* d=+0.307
+-- gemini Count
+   appceleratorstudio      584   1.83   1.30  p=0.0000* d=+0.181
+   aptanastudio            163   3.39   3.61  p=1.0000  d=-0.110
+   bamboo                  104   2.78   0.75  p=0.0000* d=+0.765
+   clover                   77   3.68   3.75  p=1.0000  d=+0.139
+   datamanagement          924   6.18   6.20  p=1.0000  d=+0.063
+   duracloud               134   2.28   0.81  p=0.0000* d=+0.603
+   jirasoftware_filtered    65   3.00   2.23  p=0.0181* d=+0.209
+   mesos                   336   2.14   1.22  p=0.0000* d=+0.391
+   moodle                  234   6.63   6.48  p=0.7751  d=+0.024
+   mule                    178   2.23   2.47  p=0.4112  d=-0.141
+   mulestudio              147   3.68   3.58  p=1.0000  d=+0.065
+   springxd                706   1.93   1.72  p=0.0181* d=+0.114
+   talenddataquality       277   4.39   3.30  p=0.0000* d=+0.283
+   talendesb               174   3.76   0.91  p=0.0000* d=+0.793
+   titanium                451   2.41   2.04  p=0.0003* d=+0.150
+   usergrid                 97   1.49   1.16  p=0.2768  d=+0.148
+-- gemini Scale
+   appceleratorstudio      583   2.21   1.30  p=0.0000* d=+0.269
+   aptanastudio            164   2.98   3.43  p=0.2492  d=-0.117
+   bamboo                  105   2.53   0.75  p=0.0000* d=+0.724
+   clover                   76   5.34   3.32  p=0.0003* d=+0.585
+   datamanagement          934  10.18   6.19  p=0.0000* d=+0.479
+   duracloud               134   4.42   0.81  p=0.0000* d=+0.858
+   jirasoftware_filtered    63   4.52   2.16  p=0.0000* d=+0.438
+   mesos                   335   5.38   1.21  p=0.0000* d=+0.737
+   moodle                  232   9.48   6.39  p=0.0000* d=+0.279
+   mule                    178   3.95   2.47  p=0.0000* d=+0.238
+   mulestudio              147   5.84   3.58  p=0.0063* d=+0.226
+   springxd                706   2.06   1.72  p=0.0000* d=+0.171
+   talenddataquality       277   5.01   3.30  p=0.0000* d=+0.425
+   talendesb               174   5.44   0.91  p=0.0000* d=+0.906
+   titanium                451   4.24   2.04  p=0.0000* d=+0.348
+   usergrid                 95   1.94   1.13  p=0.0003* d=+0.262
+-- gemini ohne
+   appceleratorstudio      584   1.95   1.30  p=0.0000* d=+0.179
+   aptanastudio            163   4.39   3.61  p=1.0000  d=-0.019
+   bamboo                  104   2.82   0.75  p=0.0000* d=+0.662
+   clover                   77   3.91   3.75  p=1.0000  d=+0.159
+   datamanagement          924   6.23   6.20  p=1.0000  d=+0.073
+   duracloud               134   3.78   0.81  p=0.0000* d=+0.740
+   jirasoftware_filtered    65   3.72   2.23  p=0.0001* d=+0.349
+   mesos                   336   2.21   1.22  p=0.0000* d=+0.288
+   moodle                  234   5.61   6.48  p=0.0030* d=-0.285
+   mule                    178   2.40   2.47  p=1.0000  d=-0.084
+   mulestudio              147   3.89   3.58  p=1.0000  d=+0.076
+   springxd                706   2.61   1.72  p=0.0000* d=+0.247
+   talenddataquality       277   3.40   3.30  p=0.6639  d=-0.076
+   talendesb               174   4.51   0.91  p=0.0000* d=+0.789
+   titanium                451   2.60   2.04  p=0.3141  d=+0.077
+   usergrid                 97   3.25   1.16  p=0.0000* d=+0.515
+-- kimi ohne
+   appceleratorstudio      584   1.90   1.30  p=0.0000* d=+0.155
+   aptanastudio            166   3.99   3.61  p=0.6667  d=+0.003
+   bamboo                  105   2.01   0.75  p=0.0000* d=+0.470
+   clover                   77   3.43   3.75  p=1.0000  d=+0.115
+   datamanagement          934   5.55   6.19  p=0.0001* d=-0.014
+   duracloud               134   2.83   0.81  p=0.0000* d=+0.685
+   mesos                   336   2.02   1.22  p=0.0000* d=+0.241
+   moodle                  234   5.60   6.48  p=0.0063* d=-0.326
+   mule                    178   2.29   2.47  p=0.6667  d=-0.107
+   mulestudio              147   3.65   3.58  p=1.0000  d=-0.003
+   springxd                706   2.51   1.72  p=0.0000* d=+0.227
+   talenddataquality       277   2.84   3.30  p=0.0020* d=-0.264
+   talendesb               174   4.20   0.91  p=0.0000* d=+0.767
+   titanium                451   2.09   2.04  p=1.0000  d=+0.008
+   usergrid                 97   2.57   1.16  p=0.0000* d=+0.305
+-- openai Count
+   appceleratorstudio      584   1.58   1.30  p=0.0016* d=+0.075
+   aptanastudio            163   3.75   3.61  p=1.0000  d=-0.038
+   bamboo                  104   1.60   0.75  p=0.0000* d=+0.403
+   clover                   77   3.43   3.75  p=0.9269  d=-0.024
+   datamanagement          924   5.90   6.20  p=0.0002* d=-0.047
+   duracloud               134   1.34   0.81  p=0.0010* d=+0.341
+   jirasoftware_filtered    64   2.69   2.20  p=1.0000  d=+0.020
+   mesos                   336   1.28   1.22  p=1.0000  d=-0.002
+   moodle                  234   6.72   6.48  p=1.0000  d=-0.055
+   mule                    178   2.25   2.47  p=0.7683  d=-0.126
+   mulestudio              147   3.59   3.58  p=1.0000  d=+0.011
+   springxd                706   1.54   1.72  p=0.0036* d=-0.077
+   talenddataquality       277   2.64   3.30  p=0.0002* d=-0.245
+   talendesb               174   2.91   0.91  p=0.0000* d=+0.658
+   titanium                451   2.54   2.04  p=1.0000  d=+0.033
+   usergrid                 97   1.56   1.16  p=0.0321* d=+0.158
+-- openai Scale
+   appceleratorstudio      584   1.63   1.30  p=0.0002* d=+0.086
+   aptanastudio            163   3.72   3.61  p=1.0000  d=-0.031
+   bamboo                  103   4.38   0.74  p=0.0000* d=+0.846
+   clover                   76   4.01   3.32  p=0.0493* d=+0.354
+   datamanagement          924   9.33   6.20  p=0.0000* d=+0.268
+   duracloud               134   1.25   0.81  p=0.0030* d=+0.320
+   jirasoftware_filtered    63   4.27   2.16  p=0.0140* d=+0.223
+   mesos                   336   1.31   1.22  p=0.6519  d=+0.018
+   moodle                  234   6.94   6.48  p=0.3603  d=-0.012
+   mule                    178   2.37   2.47  p=1.0000  d=-0.082
+   mulestudio              147   4.03   3.58  p=1.0000  d=+0.034
+   springxd                706   6.85   1.72  p=0.0000* d=+0.593
+   talenddataquality       276   5.98   3.28  p=0.0000* d=+0.296
+   talendesb               174   2.87   0.91  p=0.0000* d=+0.668
+   titanium                451   2.11   2.04  p=1.0000  d=+0.047
+   usergrid                 95   1.87   1.13  p=0.0004* d=+0.220
+-- openai ohne
+   appceleratorstudio      584   1.60   1.30  p=0.0014* d=+0.065
+   aptanastudio            163   3.71   3.61  p=1.0000  d=-0.049
+   bamboo                  104   2.61   0.75  p=0.0000* d=+0.727
+   clover                   77   4.19   3.75  p=0.3437  d=+0.305
+   datamanagement          924   5.83   6.20  p=1.0000  d=+0.062
+   duracloud               134   3.42   0.81  p=0.0000* d=+0.763
+   jirasoftware_filtered    65   3.63   2.23  p=0.0170* d=+0.183
+   mesos                   336   2.31   1.22  p=0.0000* d=+0.391
+   moodle                  234   5.36   6.48  p=0.0000* d=-0.322
+   mule                    178   2.20   2.47  p=0.2087  d=-0.121
+   mulestudio              147   3.55   3.58  p=1.0000  d=-0.008
+   springxd                706   2.55   1.72  p=0.0000* d=+0.298
+   talenddataquality       277   3.39   3.30  p=1.0000  d=-0.047
+   talendesb               174   4.14   0.91  p=0.0000* d=+0.830
+   titanium                451   2.14   2.04  p=1.0000  d=+0.006
+   usergrid                 97   3.11   1.16  p=0.0000* d=+0.564

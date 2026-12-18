@@ -1,0 +1,70 @@
+NO TEST results/RQ1_ZeroShot_Direct/kimi/jirasoftware_kimi_ZeroShot.csv
+modell   projekt                   n  MAE_LLM  MAE_Med MAE_Mean  Spearm  medP  medY
+deepseek appceleratorstudio      584     1.84     1.30     1.91    0.39     3     5
+deepseek aptanastudio            166     3.95     3.61     3.60    0.46     3     5
+deepseek bamboo                  105     1.85     0.75     1.20    0.38     3     2
+deepseek clover                   77     3.52     3.75     4.59    0.64     5     2
+deepseek datamanagement          931     5.64     6.13     8.64    0.42     5     4
+deepseek duracloud               134     2.49     0.81     0.99    0.50     5     2
+deepseek jirasoftware_filtered    65     1.83     2.23     2.39    0.49     5     3
+deepseek mesos                   336     1.59     1.22     1.41    0.49     3     2
+deepseek moodle                  234     5.15     6.48    12.61    0.26     3     3
+deepseek mule                    178     2.19     2.47     2.60    0.40     3     5
+deepseek mulestudio              147     3.70     3.58     3.66    0.29     3     5
+deepseek springxd                706     2.02     1.72     2.05    0.40     5     3
+deepseek talenddataquality       277     2.69     3.30     4.56    0.38     5     2
+deepseek talendesb               174     2.90     0.91     1.02    0.47     5     2
+deepseek titanium                451     2.14     2.04     3.02    0.35     3     5
+deepseek usergrid                 97     2.30     1.16     1.21    0.11     5     3
+kimi     appceleratorstudio      584     1.90     1.30     1.91    0.36     3     5
+kimi     aptanastudio            166     3.99     3.61     3.60    0.44     3     5
+kimi     bamboo                  105     2.01     0.75     1.20    0.44     3     2
+kimi     clover                   77     3.43     3.75     4.59    0.70     5     2
+kimi     datamanagement          934     5.55     6.19     8.67    0.45     5     4
+kimi     duracloud               134     2.83     0.81     0.99    0.51     5     2
+kimi     mesos                   336     2.02     1.22     1.41    0.48     5     2
+kimi     moodle                  234     5.60     6.48    12.61    0.16     3     3
+kimi     mule                    178     2.29     2.47     2.60    0.43     3     5
+kimi     mulestudio              147     3.65     3.58     3.66    0.42     5     5
+kimi     springxd                706     2.51     1.72     2.05    0.34     5     3
+kimi     talenddataquality       277     2.84     3.30     4.56    0.40     5     2
+kimi     talendesb               174     4.20     0.91     1.02    0.52     5     2
+kimi     titanium                451     2.09     2.04     3.02    0.42     5     5
+kimi     usergrid                 97     2.57     1.16     1.21    0.10     5     3
+gemini   appceleratorstudio      584     1.95     1.30     1.91    0.32     3     5
+gemini   aptanastudio            163     4.39     3.61     3.59    0.37     3     5
+gemini   bamboo                  104     2.82     0.75     1.19    0.43     3     2
+gemini   clover                   77     3.91     3.75     4.59    0.51     5     2
+gemini   datamanagement          924     6.23     6.20     8.70    0.42     5     4
+gemini   duracloud               134     3.78     0.81     0.99    0.45     5     2
+gemini   jirasoftware_filtered    65     3.72     2.23     2.39    0.37     8     3
+gemini   mesos                   336     2.21     1.22     1.41    0.46     5     2
+gemini   moodle                  234     5.61     6.48    12.61    0.19     5     3
+gemini   mule                    178     2.40     2.47     2.60    0.34     3     5
+gemini   mulestudio              147     3.89     3.58     3.66    0.31     3     5
+gemini   springxd                706     2.61     1.72     2.05    0.28     5     3
+gemini   talenddataquality       277     3.40     3.30     4.56    0.34     5     2
+gemini   talendesb               174     4.51     0.91     1.02    0.56     8     2
+gemini   titanium                451     2.60     2.04     3.02    0.32     3     5
+gemini   usergrid                 97     3.25     1.16     1.21    0.20     5     3
+openai   appceleratorstudio      584     1.60     1.30     1.91    0.33     5     5
+openai   aptanastudio            163     3.71     3.61     3.59    0.36     5     5
+openai   bamboo                  104     2.61     0.75     1.19    0.38     5     2
+openai   clover                   77     4.19     3.75     4.59    0.56     5     2
+openai   datamanagement          924     5.83     6.20     8.70    0.40     5     4
+openai   duracloud               134     3.42     0.81     0.99    0.28     5     2
+openai   jirasoftware_filtered    65     3.63     2.23     2.39    0.41     5     3
+openai   mesos                   336     2.31     1.22     1.41    0.41     5     2
+openai   moodle                  234     5.36     6.48    12.61    0.21     5     3
+openai   mule                    178     2.20     2.47     2.60    0.45     5     5
+openai   mulestudio              147     3.55     3.58     3.66    0.31     5     5
+openai   springxd                706     2.55     1.72     2.05    0.35     5     3
+openai   talenddataquality       277     3.39     3.30     4.56    0.42     5     2
+openai   talendesb               174     4.14     0.91     1.02    0.43     5     2
+openai   titanium                451     2.14     2.04     3.02    0.37     5     5
+openai   usergrid                 97     3.11     1.16     1.21    0.15     5     3
+fehlende Vorhersagen: {'deepseek': 3}
+deepseek  Projekte=16 | MAE LLM Ø 2.86 | MAE Median Ø 2.59 | MAE Mean Ø 3.47 | LLM besser als Median in 6/16 | Spearman Ø 0.40
+kimi      Projekte=15 | MAE LLM Ø 3.17 | MAE Median Ø 2.62 | MAE Mean Ø 3.54 | LLM besser als Median in 5/15 | Spearman Ø 0.41
+gemini    Projekte=16 | MAE LLM Ø 3.58 | MAE Median Ø 2.60 | MAE Mean Ø 3.47 | LLM besser als Median in 2/16 | Spearman Ø 0.37
+openai    Projekte=16 | MAE LLM Ø 3.36 | MAE Median Ø 2.60 | MAE Mean Ø 3.47 | LLM besser als Median in 4/16 | Spearman Ø 0.36

@@ -1,0 +1,420 @@
+nr,antwort,kategorie,begruendung
+4,UNKNOWN,U,
+7,UNKNOWN,U,
+8,"When the datastore cache is being populated, there is a race condition that can occur if a file is added to the cache while it is also being marked as exempt. This can lead to the file being incorrectly added to the cache, even though it should have been excluded.
+
+The race condition occurs in the following scenario:
+
+1. A file is added to the datastore cache.
+2. Before the file is fully processed and added to the cache, it is marked as exempt.
+3. The cache population process continues, and the file is added to the cache, even though it should have been excluded.
+
+This can lead to unexpected behavior and potential data inconsistencies.
+
+To reproduce this issue, you would need to:
+
+1. Set up a datastore with a large number of files.
+2. Initiate a cache population process.
+3. Concurrently, add a file to the datastore and immediately mark it as exempt.
+4. Observe that the exempt file is present in the datastore cache.",A,"erfundener Ablauf (Datei wird beim Befüllen als exempt markiert); Hardlinks, Kontextmanager, mehrere Prozesse, eindeutige Namen fehlen"
+24,UNKNOWN,U,
+25,UNKNOWN,U,
+27,UNKNOWN,U,
+30,UNKNOWN,U,
+32,UNKNOWN,U,
+34,UNKNOWN,U,
+37,"Currently the custom menu and primary navigation are rendered separately, even though they are both navigation elements that appear in the same area of the page. This leads to inconsistent rendering and makes it difficult to manage the order of items.
+
+The custom menu (from $CFG->custommenuitems) and the primary navigation (from $CFG->menumain) should be combined into a single renderer so that they can be output as a single navigation structure. This will allow for better control over the ordering of items and ensure consistent styling and behaviour.
+
+This change will require:
+1. Creating a new combined navigation renderer
+2. Updating the page output to use the new renderer
+3. Ensuring backwards compatibility for themes that may be overriding the existing renderers
+4. Updating the theme boost and classic to use the new combined navigation
+
+The goal is to have a single navigation structure that can contain both custom menu items and primary navigation items, with the ability to control their relative ordering.",A,"allgemein aus dem Titel; „eine Liste von Navigationsknoten“, Backend-Arbeit, Übergabe fehlen"
+50,"The issue MDL-71570 is a bug report in the Moodle Jira tracker. The description is as follows:
+
+""Uses of deprecated [grade,core] string detected
+
+The string 'grade' is deprecated and should be replaced with 'core_grade'.
+
+This issue is to track the replacement of all instances of the deprecated string.
+
+Steps to reproduce:
+1. Not applicable for this issue.
+
+Expected outcome:
+All instances of the deprecated string 'grade' are replaced with 'core_grade'.""",A,"behauptet, die Beschreibung zu kennen, Inhalt aber erfunden (Ersatz core_grade); Logs, PHP 8, Behat fehlen"
+52,UNKNOWN,U,
+53,UNKNOWN,U,
+62,"Combine both the custom menu & primary navigation renderers
+
+**Context**
+
+Currently, there are two separate renderers for the navigation:
+
+*   `core_renderer::navigation`
+*   `core_renderer::custom_menu`
+
+These renderers are responsible for rendering the primary navigation and the custom menu respectively.
+
+**Problem**
+
+The primary navigation and custom menu are very similar in their structure and functionality. They both render a list of navigation items, which can be nested. This leads to a lot of duplicated code and makes it difficult to maintain and extend the navigation system.
+
+**Proposed Solution**
+
+Combine the two renderers into a single, more generic renderer that can handle both primary navigation and custom menus. This will involve:
+
+*   Creating a new renderer that can render a generic list of navigation items.
+*   Refactoring the existing `navigation` and `custom_menu` renderers to use the new generic renderer.
+*   Ensuring that any specific styling or functionality for the primary navigation or custom menu is handled appropriately.
+
+**Benefits**
+
+*   **Reduced code duplication:** A single renderer will eliminate the need for two separate renderers, reducing the amount of code that needs to be maintained.
+*   **Improved maintainability:** With less code, it will be easier to fix bugs and make changes to the navigation system.
+*   **Increased flexibility:** A more generic renderer will make it easier to add new types of navigation or to customize the existing navigation in new ways.
+*   **Better performance:** Potentially, a single, optimized renderer could lead to performance improvements.
+
+**Tasks**
+
+1.  Create a new generic navigation renderer.
+2.  Refactor `core_renderer::navigation` to use the new renderer.
+3.  Refactor `core_renderer::custom_menu` to use the new renderer.
+4.  Update any relevant templates or CSS to accommodate the changes",A,"allgemein aus dem Titel, erfundene Renderer-Namen"
+66,UNKNOWN,U,
+71,"The current implementation of the log store writes each log event to the database as a full event object. This can lead to performance issues, especially when dealing with a large number of log events.
+
+This issue proposes to buffer raw log data instead of full events in log stores. This means that instead of creating a full event object for each log entry, we will store the raw data in a buffer and then write it to the database in batches. This approach is expected to improve performance by reducing the number of database writes and the amount of data being processed.
+
+The implementation details will involve:
+
+*   Modifying the log store to accept raw data as input.
+*   Implementing a buffering mechanism to store raw data.
+*   Defining a batch size for writing buffered data to the database.
+*   Ensuring that the buffered data is correctly processed and written to the database, even in case of errors or system shutdowns.
+
+This change is expected to have a significant impact on the performance of Moodle's logging system, especially for sites with high activity.",A,"erfunden (Leistung, Batch-Schreiben); Snapshots, origin, nicht zu speichernde Events fehlen"
+78,UNKNOWN,U,
+80,UNKNOWN,U,
+82,UNKNOWN,U,
+84,UNKNOWN,U,
+89,UNKNOWN,U,
+96,UNKNOWN,U,
+111,UNKNOWN,U,
+113,"The notice about drag & drop being available is hidden under the navbar.
+
+Steps to reproduce:
+1. Go to a course page.
+2. Scroll down the page so that the navbar is visible.
+3. Observe the notice about drag & drop being available.
+
+Expected result:
+The notice should be visible above the navbar.
+
+Actual result:
+The notice is hidden under the navbar.",A,nur Titel umschrieben; „beim Einschalten der Bearbeitung“ fehlt
+114,UNKNOWN,U,
+118,"The secondary navigation in Moodle 4.0 has some issues for students:
+
+1. The ""My courses"" link in the secondary navigation is not useful for students as it takes them to the same page they are already on (the dashboard). It should be removed for students.
+
+2. The ""Course overview"" link in the secondary navigation is confusing for students as it takes them to a page that looks similar to the dashboard but with different content. It should be renamed to ""My courses"" to match the link in the primary navigation.
+
+3. The ""Timeline"" and ""Calendar"" links in the secondary navigation are not useful for students as they are already available in the primary navigation. They should be removed from the secondary navigation.
+
+4. The ""Private files"" link in the secondary navigation is not useful for students as it is already available in the primary navigation. It should be removed from the secondary navigation.
+
+5. The ""Content bank"" link in the secondary navigation is not useful for students as they do not have permission to access it. It should be removed for students.
+
+6. The ""Badges"" link in the secondary navigation is not useful for students as it is already available in the primary navigation. It should be removed from the secondary navigation.
+
+7. The ""Preferences"" link in the secondary navigation is not useful for students as it is already available in the primary navigation. It should be removed from the secondary navigation.
+
+8. The ""Grades"" link in the secondary navigation should be renamed to ""Grade overview"" to make it clearer what it does.
+
+9. The ""Reports"" link in the secondary navigation should be renamed to ""Activity reports"" to make it clearer what it does.
+
+10. The ""Profile"" link in the secondary navigation should be renamed to ""User profile"" to make it clearer what it does.
+
+Note: This issue is related to MDL-73913 which covers similar issues for teachers.",A,erfundene Liste von Links; Download-Button und Abmelden fehlen; nennt Nachbarnummer MDL-73913 (aus der ID abgeleitet)
+120,UNKNOWN,U,
+124,UNKNOWN,U,
+125,UNKNOWN,U,
+133,UNKNOWN,U,
+137,UNKNOWN,U,
+143,"The String component should be able to parse HTML in strings.
+
+Currently, the String component does not parse HTML tags within strings. This means that if a string contains HTML markup, such as `<strong>` or `<em>`, these tags are displayed literally in the output rather than being rendered as HTML.
+
+For example, if a string is defined as:
+`$string = 'This is a <strong>bold</strong> string.';`
+
+And it is displayed using the String component, the output will be:
+`This is a <strong>bold</strong> string.`
+
+Instead, it should be rendered as:
+This is a **bold** string.
+
+This issue is particularly relevant for strings that are intended to be displayed with rich text formatting. The String component should be enhanced to recognize and parse common HTML tags, allowing for the proper rendering of formatted text.
+
+**Expected behavior:**
+The String component should parse HTML tags within strings and render them accordingly.
+
+**Actual behavior:**
+The String component displays HTML tags literally without parsing them.
+
+**Steps to reproduce:**
+1. Define a string variable containing HTML markup.
+2. Use the String component to display this string.
+3. Observe that the HTML tags are not rendered as intended.
+
+**Workaround:**
+Currently, there is no direct workaround within the String component itself. Developers would need to manually process the HTML before passing it to the String component, or use alternative methods for displaying formatted text.",A,"allgemein; React, Prop parseHTML, dangerouslySetInnerHTML fehlen"
+145,UNKNOWN,U,
+155,UNKNOWN,U,
+156,UNKNOWN,U,
+164,UNKNOWN,U,
+169,UNKNOWN,U,
+172,UNKNOWN,U,
+175,UNKNOWN,U,
+179,UNKNOWN,U,
+182,UNKNOWN,U,
+186,UNKNOWN,U,
+189,UNKNOWN,U,
+190,UNKNOWN,U,
+200,UNKNOWN,U,
+203,UNKNOWN,U,
+204,UNKNOWN,U,
+208,UNKNOWN,U,
+217,UNKNOWN,U,
+223,UNKNOWN,U,
+227,UNKNOWN,U,
+230,UNKNOWN,U,
+233,UNKNOWN,U,
+236,UNKNOWN,U,
+239,UNKNOWN,U,
+247,UNKNOWN,U,
+256,UNKNOWN,U,
+258,UNKNOWN,U,
+261,"The log stores (particularly the internal log store) currently buffer full event objects in memory. This can consume significant memory when large numbers of events are being processed, especially for events with large amounts of raw data.
+
+The log stores should be modified to buffer only the raw event data (as would be stored in the database) rather than the full event objects. This will reduce memory usage significantly, particularly when processing large batches of events.
+
+This change should be made in a way that maintains backward compatibility for any custom log stores that may rely on the current behavior.",A,"Speicherverbrauch als Grund, aber aus dem Titel naheliegend; Snapshots, origin, Restore fehlen"
+273,UNKNOWN,U,
+278,UNKNOWN,U,
+281,UNKNOWN,U,
+283,UNKNOWN,U,
+288,"The `meas_extensions.photometryKron` package currently calculates Kron magnitudes. These calculations do not account for aperture corrections, which are necessary to correct for light that falls outside the Kron aperture. This can lead to systematic errors in the photometry, especially for extended sources.
+
+This ticket is to add aperture corrections to the Kron magnitude calculations in `meas_extensions.photometryKron`. This will involve:
+
+1.  **Implementing an aperture correction algorithm:** This could involve fitting a model to the radial profile of the source and extrapolating the flux beyond the Kron aperture, or using a simpler empirical correction based on the shape of the light profile.
+2.  **Integrating the correction into the `photometryKron` task:** The calculated aperture correction should be applied to the Kron magnitudes before they are output.
+3.  **Testing and validation:** The new functionality should be thoroughly tested to ensure accuracy and to compare the results with other photometry methods.
+
+This enhancement will improve the accuracy of photometric measurements for extended sources in LSST data.",A,allgemeine Erklärung zu Aperturkorrektur; Umstellung auf das neue Messframework und Epic fehlen
+295,UNKNOWN,U,
+296,"When the `backup_auto_activities` setting is disabled, deleted activities cannot be restored from the recycle bin.
+
+**Steps to reproduce:**
+
+1.  Disable the `backup_auto_activities` setting in Moodle. This can be done by navigating to Site administration > Server > Backup > Backup settings and unchecking the ""Backup activities automatically"" option.
+2.  Create a course and add an activity to it (e.g., a Forum).
+3.  Delete the activity.
+4.  Navigate to the course recycle bin.
+5.  Attempt to restore the deleted activity.
+
+**Expected behavior:**
+
+The deleted activity should be successfully restored from the recycle bin.
+
+**Actual behavior:**
+
+The restore operation fails, and the activity cannot be recovered. An error message may be displayed, or the restore button might be unresponsive.",A,"allgemeine Reproduktionsschritte (Forum als Beispiel naheliegend); falscher Menüpfad; Cron, PHP-Notices fehlen"
+297,UNKNOWN,U,
+301,UNKNOWN,U,
+303,UNKNOWN,U,
+312,"When you drag a file over a course page, a notice appears saying ""Drop files here to upload them"". However, this notice is hidden under the navbar (the fixed navigation bar at the top of the page).
+
+Steps to reproduce:
+1. Go to a course page
+2. Drag a file from your computer over the page
+3. Notice that the ""Drop files here to upload them"" message appears under the navbar
+
+Expected result: The notice should appear on top of the navbar or the navbar should be hidden when dragging files.
+
+Actual result: The notice is hidden under the navbar.",A,erfunden (Datei über die Seite ziehen); Bearbeitungsmodus fehlt
+314,"When a student is enrolled in a course, the secondary navigation menu (the one that appears on the left side of the screen) is not displayed. This prevents students from accessing course resources and activities.
+
+Steps to reproduce:
+1. Log in as a student.
+2. Enroll in a course.
+3. Navigate to the course page.
+
+Expected result:
+The secondary navigation menu should be displayed on the left side of the screen, allowing the student to access course content.
+
+Actual result:
+The secondary navigation menu is not displayed.",A,erfunden (Navigation fehlt ganz)
+317,UNKNOWN,U,
+321,UNKNOWN,U,
+322,UNKNOWN,U,
+324,UNKNOWN,U,
+325,UNKNOWN,U,
+326,UNKNOWN,U,
+330,UNKNOWN,U,
+331,UNKNOWN,U,
+332,"The recently accessed courses block has a very small padding between the course entries. This makes it difficult to distinguish between individual courses, especially when there are many courses listed.
+
+It would be beneficial to increase the padding between the course entries to improve readability and user experience.
+
+**Steps to reproduce:**
+
+1. Log in to Moodle as a user with access to multiple courses.
+2. Navigate to a page where the ""Recently accessed courses"" block is displayed (e.g., the dashboard).
+3. Observe the spacing between the individual course entries within the block.
+
+**Expected result:**
+
+There should be a noticeable and comfortable amount of vertical padding between each course entry in the ""Recently accessed courses"" block, making it easier to visually separate and identify each course.
+
+**Actual result:**
+
+The padding between course entries is very minimal, leading to a cramped and less readable display.",A,allgemein aus dem Titel; „bei eingeschalteter Bearbeitung“ fehlt
+333,UNKNOWN,U,
+335,UNKNOWN,U,
+347,UNKNOWN,U,
+348,UNKNOWN,U,
+352,UNKNOWN,U,
+360,UNKNOWN,U,
+362,UNKNOWN,U,
+363,UNKNOWN,U,
+367,"Temporary make the MTDome CSC work with the ApSCS state machine
+
+This ticket is to temporarily enable the MTDome CSC to work with the ApSCS state machine.
+This is a temporary measure and will be removed once the MTDome CSC is fully integrated with the new state machine.",A,"nur Titel umschrieben; LabVIEW, dauerhafte Statusänderungen fehlen"
+369,"This is a **PR only** issue.
+
+**Description:**
+
+The block edit controls incorrectly check for an ""empty"" block title. This can lead to unexpected behavior when trying to save or edit blocks, especially if the title contains only whitespace.
+
+**Steps to Reproduce:**
+
+1.  Navigate to a course page with blocks enabled.
+2.  Attempt to edit a block whose title contains only whitespace characters (e.g., ""   "").
+3.  Observe the behavior of the block edit controls.
+
+**Expected Behavior:**
+
+The block edit controls should correctly identify a title containing only whitespace as ""empty"" and handle it appropriately, allowing for saving or editing without errors.
+
+**Actual Behavior:**
+
+The block edit controls incorrectly treat a title with only whitespace as non-empty, potentially leading to issues with saving or editing the block.",A,erfundene Fehlerbeschreibung zum verlinkten Ticket; Original ist nur Review-Platzhalter
+372,UNKNOWN,U,
+374,UNKNOWN,U,
+377,Add behat tests for displaying scales in gradebook,A,wiederholt nur den Titel
+379,UNKNOWN,U,
+383,"This is a proof of concept for integrating JavaScript unit testing into Moodle.
+
+The goal is to set up a basic framework for testing future React components using Jest and React Testing Library. This will involve:
+
+*   **Setting up Jest:** Configuring Jest as the test runner.
+*   **Integrating React Testing Library:** Adding the necessary dependencies and configuration for React Testing Library.
+*   **Creating a simple test case:** Writing a basic unit test for a hypothetical React component to demonstrate the setup.
+*   **Running tests:** Showing how to execute the tests from the command line.
+
+This issue is a starting point and aims to provide a foundation for more comprehensive unit testing in future development.",A,"erfunden (Jest, React Testing Library); zwei Discovery-Tickets, Richtlinien, Doku fehlen"
+387,UNKNOWN,U,
+388,UNKNOWN,U,
+389,"When a user is subscribed to a forum, the subscription toggle button shows a visible label of ""Subscribed"" but has an accessible name (aria-label) of ""Unsubscribe from this forum"". This creates a mismatch between the visible text and the accessible name, which fails WCAG 2.5.3 Label in Name.
+
+The visible label should match or be contained within the accessible name to ensure that speech recognition users can activate the control by speaking the visible text.
+
+Steps to reproduce:
+1. Navigate to a forum where you are subscribed
+2. Inspect the subscription toggle button
+3. Observe that the visible text says ""Subscribed"" but the aria-label says ""Unsubscribe from this forum""
+
+Expected result: The accessible name should contain the visible text ""Subscribed"" (e.g., ""Subscribed - Unsubscribe from this forum"" or similar)
+
+Actual result: The accessible name ""Unsubscribe from this forum"" does not contain the visible text ""Subscribed""",A,beschreibt das Problem aus dem Titel; Original ist nur Review-Platzhalter
+392,UNKNOWN,U,
+399,UNKNOWN,U,
+403,UNKNOWN,U,
+404,UNKNOWN,U,
+406,UNKNOWN,U,
+416,UNKNOWN,U,
+420,UNKNOWN,U,
+422,"When the backup_auto_activities setting is disabled, deleted activities cannot be restored from the recycle bin.
+
+Steps to reproduce:
+1. Disable the backup_auto_activities setting (Site administration > Courses > Backups > Automated backup settings)
+2. Delete an activity from a course
+3. Go to the course recycle bin
+4. Try to restore the deleted activity
+
+Expected result: The activity should be restored successfully.
+
+Actual result: The activity is not restored. An error message is displayed: ""The activity was not restored because the automated backup settings do not include activities.""
+
+This is a regression from MDL-60470.",A,"Menüpfad stimmt fast mit dem Original überein, ist aber allgemeines Moodle-Wissen (Einstellung steht im Titel); Fehlermeldung und „Regression aus MDL-60470“ erfunden; Cron, Notices fehlen"
+423,UNKNOWN,U,
+432,UNKNOWN,U,
+435,"**Description**
+
+**Problem:**
+
+When a user is subscribed to a forum, the ""Unsubscribe"" button's accessible name contradicts its visible label. This violates WCAG 2.5.3 (Label or Name), which states that the accessible name of a user interface component must be the same as the visible label.
+
+**Steps to Reproduce:**
+
+1. Navigate to a Moodle course.
+2. Access a forum.
+3. Subscribe to the forum.
+4. Observe the ""Unsubscribe"" button.
+
+**Expected Result:**
+
+The accessible name of the ""Unsubscribe"" button should be ""Unsubscribe"".
+
+**Actual Result:**
+
+The accessible name of the ""Unsubscribe"" button is ""Subscribe"". This is because the button's text changes from ""Subscribe"" to ""Unsubscribe"" when the user is subscribed, but the underlying accessible name remains ""Subscribe"".
+
+**Impact:**
+
+This issue can cause confusion and difficulty for users who rely on screen readers or other assistive technologies to navigate and interact with the Moodle interface. They may be misled by the accessible name and perform the wrong action.
+
+**Proposed Solution:**
+
+The accessible name of the ""Unsubscribe"" button should be dynamically updated to match its visible label when the subscription status changes. This can be achieved by updating the `aria-label` attribute of the button element accordingly.",A,erfunden (Name bleibt „Subscribe“); Original ist nur Review-Platzhalter
+436,UNKNOWN,U,
+437,"The recently accessed courses block currently has very little padding between the course cards, making the block look cramped and difficult to read. This is particularly noticeable when there are multiple courses displayed.
+
+We should increase the padding between the elements to improve the visual appearance and readability of this block.
+
+This affects the recentlyaccessedcourses block in the dashboard.",A,allgemein aus dem Titel; Bearbeitungsmodus fehlt
+438,UNKNOWN,U,
+439,UNKNOWN,U,
+443,UNKNOWN,U,
+445,UNKNOWN,U,
+447,UNKNOWN,U,
+461,"Add a new component to `VisitImage` that stores the subtracted background.
+
+This component should be a `MaskedImage` and should be populated by the `Background` task.
+
+The `Background` task should be modified to write the subtracted background to this new component.
+
+The `VisitImage` class should be modified to accept this new component.
+
+The `VisitImage` class should be modified to provide access to this new component.",A,"erfunden (MaskedImage, Background-Task); Exposure, lsst.images, visit_image_background fehlen"
+463,UNKNOWN,U,
+472,UNKNOWN,U,
+474,UNKNOWN,U,

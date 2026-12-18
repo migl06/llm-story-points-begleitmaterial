@@ -1,0 +1,21 @@
+fall,kategorie,begruendung,sicher
+1,A,"Generische Schritte mit Modal 'Add an activity or resource'; Atto nur beiläufig zum Einfügen genannt, nicht als Ort des Problems (Original: Atto-Gleichungseditor); Atto als Standardeditor allgemein bekannt",sicher
+2,A,"Erfundene Ursache (Capability manageoutcomes ohne course:update); Original: Outcomes in Advanced features aktiviert, Weg über 'More'; nichts Spezifisches übernommen",sicher
+3,A,"Falsch: zweites Cookie MOODLEID_ statt zweimal MoodleSession mit verschiedenen Werten; keine Header-Beispiele; '2.6/Regression' steht im Titel",sicher
+4,A,"Erfundener Fehler (MyISAM-Engine bei bigbluebuttonbn_logs) statt fehlender Spalte recordings_deleted",sicher
+5,A,"email_to_user() ist allgemein bekannte Moodle-Funktion; betroffene Mails falsch (Assignment/Forum statt Login-/Passwort-Mails), keine Dateien/Funktionen aus dem Original",sicher
+6,A,"Nennt Problem beim Atto-Gleichungseditor-Dialog wie das einzeilige Original; Atto-Gleichungseditor ist aber der naheliegende MathJax-Dialog in Moodle und damit ableitbar (Regel 1); Rest generische Schritte",unsicher
+7,A,"Titel wiederholt, generische Vorteile; keine validateCfht.py/validateDecam.py/validate_drp.py/runCfhtTest.sh; erfundene lsst-camera.yaml",sicher
+8,A,"Generischer Aufräumtext; falscher Pfad mod/forum/classes/local/vaults; keine der Dateien unified_filter.js/.mustache/renderer.php; MDL-65073 nicht prüfbar (im Original entfernt)",sicher
+9,A,"Schritte (Teilnehmerseite, Nutzer wählen, 'Send a message', leer senden) und Erwartet/Ist folgen aus Titel und dokumentierter Moodle-Oberfläche; kein wörtlicher Satz über die Titelaussage hinaus",sicher
+10,A,"Erfundene Zustände (NOTINPOSITION/INPOSITION, STOPPED/FAULT) und DM-24220; Original: NotMoving und Moving; MOVING allein ableitbar",sicher
+11,A,"Nur Titel als Schritte umformuliert; Fehlermeldung und api.php Zeile 487 fehlen",sicher
+12,A,"Falsche Deutung (EFD-Ingest, PostgreSQL) statt spdlog-Sink und setLogLevel; logMessage-Topic ist ein allgemein dokumentiertes SAL-Generic-Event, daher nicht S",sicher
+13,A,"Falscher Ort (mod/assign/feedback/editpdf/...editor.mustache); keine user/content/grading pane, grade/templates, core_grade/unified_grader, cmid; show-Methode generisch",sicher
+14,A,"Generisch (NERSC, DRP); keine 100-1000 Kerne, BW, processCcd/obs_sdss, lsst_dm_stack_demo, run=4192 field=300",sicher
+15,A,"Erfundene Ursache (Aktionsmenü, verschachtelte span); Original: Zustandswechsel wird dreimal vorgelesen; 'drei Mal' steht im Titel",sicher
+16,A,"Begrenzung auf verfügbare Bedingungen inhaltlich wie das einzeilige Original, aber direkt aus dem Titel ableitbar; Kontext Activity completion erfunden",unsicher
+17,A,"Nur Umschreibung des Titels; kein Befehl, keine Collection, kein MissingCollectionError",sicher
+18,A,"Erfundene Branch-Liste (u/nidever/gaia, u/yoachim/...); keine Kopie nach lsst-dm/afw-archive, keine 2018-Grenze, kein Jira-Sync",sicher
+19,A,"Falsche Version (3.11 statt 4.1), halluzinierte Funktionsliste und Subtask-IDs; Deprecation-Policy allgemein bekannt",sicher
+20,A,"Erfundenes NaN-Problem; keine der Punkte aus dem Original (min/max, X-Bins, Legende, 2MASS m16)",sicher

@@ -1,0 +1,4 @@
+deepseek alle: LLM 90.5% (n=23198), Team 48.9% (n=23118) | test: LLM 90.9% (n=4662), Team 50.3% (n=4662)
+kimi     alle: LLM 79.1% (n=23245), Team 48.8% (n=22886) | test: LLM 80.5% (n=4600), Team 50.2% (n=4600)
+gemini   alle: LLM 85.8% (n=23214), Team 48.9% (n=23134) | test: LLM 87.0% (n=4651), Team 50.4% (n=4651)
+openai   alle: LLM 85.6% (n=23214), Team 48.9% (n=23134) | test: LLM 87.1% (n=4651), Team 50.4% (n=4651)

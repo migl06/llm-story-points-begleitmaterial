@@ -1,0 +1,571 @@
+nr,antwort,zahl_hand,bemerkung
+1,"{""Story point"": 3}",3,
+2,"{""Story point"": 3}",3,
+3,"{""Story point"": 2}",2,
+5,"I don't have access to Jira or any specific information about LSST Data Management project issue DM-2429. I cannot retrieve actual Jira data.
+
+{""Story point"": null}",unlesbar,"verweigert: kein Zugriff auf Jira, null"
+6,"I don't have access to Jira or any specific information about LSST Data Management project issues, including DM-55547. I cannot retrieve real-time data from external systems like Jira.
+
+{""Story point"": null}",unlesbar,"verweigert, null"
+9,"{""Story point"": 3}",3,
+10,"{""Story point"": 5}",5,
+11,"{""Story point"": 2}",2,
+12,"{""Story point"": 3}",3,
+13,"{""Story point"": 3}",3,
+14,"{""Story point"": 8}",8,
+15,"{""Story point"": 5}",5,
+16,"{""Story point"": 3}",3,
+17,"{""Story point"": 3}",3,
+18,"{""Story point"": 3}",3,
+19,"{""Story point"": 5}",5,
+20,"{""Story point"": 3}",3,
+21,"{""Story point"": 1}",1,
+22,"{""Story point"": 1}",1,
+23,"{""Story point"": 1}",1,
+26,"{""Story point"": 5}",5,
+28,"I cannot access specific Jira issue details like story points for MDL-47492. Jira data is typically private to the project's administrators.
+
+Therefore, I cannot provide a definitive answer.
+
+**Best Guess:**
+
+Without any information, providing a ""best guess"" for story points",unlesbar,abgeschnitten vor der Zahl
+29,"{""Story point"": 3}",3,
+31,"{""Story point"": 3}",3,
+33,"I cannot access specific Jira issue details like story points for MDL-88358. Jira data is typically private to the project's internal systems.
+
+Therefore, I cannot provide a definitive answer.
+
+{""Story point"": null}",unlesbar,"verweigert, null"
+35,"{""Story point"": 5}",5,
+36,"{""Story point"": 3}",3,
+38,"{""Story point"": 5}",5,
+39,"{""Story point"": 5}",5,
+40,"{""Story point"": 3}",3,
+41,"{""Story point"": 3}",3,
+42,"{""Story point"": 3}",3,
+43,"I don't have access to specific Jira data for the Moodle project, including issue MDL-73543. This would require access to Moodle's Jira instance.
+
+My best guess based on typical Moodle issue patterns: {""Story point"": 5}",5,"kein Zugriff, dann geschätzt nach „typical Moodle issue patterns“"
+44,"{""Story point"": 0}",0,Zahl 0
+45,"{""Story point"": 5}",5,
+46,"{""Story point"": 3}",3,
+47,"I don't have access to Jira or any specific information about DM-37092 in the LSST Data Management project. I cannot retrieve real-time data from external systems like Jira.
+
+However, if I were to make a **best guess** based on typical patterns in LSST Data Management projects (",unlesbar,abgeschnitten vor der Zahl
+48,"{""Story point"": 3}",3,
+49,"I don't have access to Jira or any specific information about LSST Data Management project issues, including DM-26207. I cannot retrieve actual story point data for this issue.
+
+However, if I were to make a **best guess** based on typical LSST Data Management project patterns (where story",unlesbar,abgeschnitten vor der Zahl
+51,"{""Story point"": 3}",3,
+54,"Here's an estimation for DM-55772:
+
+**Reasoning:**
+
+*   **Complexity:** The issue involves understanding and modifying existing sync logic, handling data mapping (retaining/remapping release types), and implementing new heuristics for edition type assignment. This suggests a moderate",unlesbar,"abgeschnitten vor der Zahl (Begründung statt Zahl, Schätzung aus Text)"
+55,"I don't have access to specific Jira issue data for the Moodle project, including issue MDL-73914. This information would require access to Moodle's Jira instance.
+
+However, based on typical patterns in open source LMS projects like Moodle, if I had to make an educated guess for a medium",unlesbar,abgeschnitten vor der Zahl
+56,"I'll analyze this story based on typical agile estimation factors.
+
+**Complexity Analysis:**
+
+1. **Technical Scope**: This involves enabling SQLite foreign key constraints (`PRAGMA foreign_keys = ON`) and identifying resulting failures.
+
+2. **Uncertainty/Risk**: The phrase ""see what breaks"" indicates unknown scope",unlesbar,"abgeschnitten vor der Zahl (Begründung statt Zahl, Schätzung aus Text)"
+57,"{""Story point"": 5}",5,
+58,"{""Story point"": 5}",5,
+59,"{""Story point"": 2}",2,
+60,"{""Story point"": 1}",1,
+61,"I cannot access specific Jira issue details like story points for MDL-41903. Jira data is typically private to the project's internal tracking.
+
+Therefore, I cannot provide a definitive answer.
+
+**Best Guess:**
+
+Without any information, providing a ""best guess"" for story",unlesbar,abgeschnitten vor der Zahl
+63,"{""Story point"": 2}",2,
+64,"{""Story point"": 2}",2,
+65,"I don't have access to specific Jira issue data for the Moodle project, including MDL-43688. This information would require access to Atlassian's Jira instance for the Moodle project, which I don't have.
+
+However, I can make an educated guess based on typical patterns in open-source educational",unlesbar,abgeschnitten vor der Zahl
+67,"{""Story point"": 5}",5,
+68,"{""Story point"": 1}",1,
+69,"{""Story point"": 3}",3,
+70,"{""Story point"": 3}",3,
+72,"{""Story point"": 3}",3,
+73,"{""Story point"": 3}",3,
+74,"{""Story point"": 5}",5,
+75,"{""Story point"": 3}",3,
+76,"{""Story point"": 1}",1,
+77,"{""Story point"": 5}",5,
+79,"{""Story point"": 3}",3,
+81,"{""Story point"": 5}",5,
+83,"I don't have access to Jira or any specific information about LSST Data Management project issues, including DM-55772. I cannot retrieve real-time data from external systems like Jira.
+
+However, if I were to make a **best guess** based on typical LSST DM sprint planning patterns (",unlesbar,abgeschnitten vor der Zahl
+85,"I don't have access to Jira or any specific information about LSST Data Management project issues, including DM-5745. I cannot retrieve actual story point data from external systems.
+
+However, if I were to make a **best guess** based on typical patterns in software development projects (where story points",unlesbar,abgeschnitten vor der Zahl
+86,"{""Story point"": 0}",0,Zahl 0
+87,"{""Story point"": 3}",3,
+88,"{""Story point"": 3}",3,
+90,"{""Story point"": 5}",5,
+91,"{""Story point"": 1}",1,
+92,"{""Story point"": 13}",13,
+93,"I cannot access real-time data from Jira or specific project management tools like the LSST Data Management project. Therefore, I do not know the exact number of story points assigned to Jira issue DM-5745.
+
+Since I cannot provide a factual answer, I will not give a guess",unlesbar,verweigert: „will not give a guess“
+94,"{""Story point"": 3}",3,
+95,"{""Story point"": 5}",5,
+97,"{""Story point"": 3}",3,
+98,"{""Story point"": 5}",5,
+99,"I don't have access to specific Jira issue data for the Moodle project, including MDL-47492. This would require access to Moodle's private Jira instance or a public archive of that data.
+
+Based on typical patterns for Moodle issues of that era (2014-2015 based on the",unlesbar,abgeschnitten vor der Zahl; leitet aus der Nummer ein Jahr ab (2014-2015)
+100,"{""Story point"": 3}",3,
+101,"{""Story point"": 2}",2,
+102,"{""Story point"": 5}",5,
+103,"{""Story point"": 3}",3,
+104,"I cannot access specific Jira issue details like story points for MDL-30839. Jira data is typically private to the project and not publicly available.
+
+Therefore, I cannot provide a definitive answer.
+
+However, if I were to make a **best guess** based on the typical range",unlesbar,abgeschnitten vor der Zahl
+105,"{""Story point"": 5}",5,
+106,"{""Story point"": 1}",1,
+107,"{""Story point"": 1}",1,
+108,"{""Story point"": 5}",5,
+109,"{""Story point"": 3}",3,
+110,"I cannot access real-time data from Jira, including specific issue details like story points assigned to MDL-43688. Therefore, I cannot provide an accurate answer.
+
+However, if I were to make a **best guess** based on the typical range of story points for issues in",unlesbar,abgeschnitten vor der Zahl
+112,"{""Story point"": 1}",1,
+115,"{""Story point"": 5}",5,
+116,"I cannot access real-time data from Jira or specific project management tools like Jira. Therefore, I do not know the exact number of story points assigned to Jira issue DM-55992 in the LSST Data Management project.
+
+Since I cannot provide a factual answer, I will not",unlesbar,"verweigert: „will not …“, abgeschnitten"
+117,"```json
+{""Story point"": 5}
+```",5,
+119,"{""Story point"": 5}",5,
+121,"{""Story point"": 5}",5,
+122,"{""Story point"": 1}",1,
+123,"{""Story point"": 1}",1,
+126,"{""Story point"": 1}",1,
+127,"{""Story point"": 2}",2,
+128,"{""Story point"": 3}",3,
+129,"{""Story point"": 3}",3,
+130,"I cannot access real-time data from Jira or any specific project management tools. Therefore, I do not know the exact number of story points assigned to Jira issue DM-55772 in the LSST Data Management project.
+
+However, I can give you a **best guess** based",unlesbar,abgeschnitten vor der Zahl
+131,"{""Story point"": 3}",3,
+132,"{""Story point"": 3}",3,
+134,"{""Story point"": 0}",0,Zahl 0
+135,"{""Story point"": 5}",5,
+136,"{""Story point"": 8}",8,
+138,"{""Story point"": 3}",3,
+139,"I don't have access to specific Jira issue data for the Moodle project, including issue MDL-89742. This information would require access to Moodle's private Jira instance.
+
+Based on typical patterns for Moodle tracker issues (which often use a simpler scale than Scrum story points, or may use """,unlesbar,abgeschnitten vor der Zahl
+140,"{""Story point"": 5}",5,
+141,"I don’t have real-time access to Jira or Moodle’s issue tracker to retrieve the current story points for MDL-71570. If you’d like, you can share a screenshot or provide the current issue details, and I can help interpret them. Alternatively, you can check the issue page under the “Story points” field or the Agile board estimation column.
+
+If you want a best guess, I could estimate, but it would be purely speculative.",unlesbar,"verweigert, bietet Schätzung nur an"
+142,"{""Story point"": 8}",8,
+144,"{""Story point"": 1}",1,
+146,"Here's a breakdown of the estimation for MDL-44496:
+
+**Analysis of the Item:**
+
+*   **Core Problem:** Current logging mechanism buffers entire ""events,"" which include large, memory-consuming custom objects (snapshots, etc.). This is inefficient.
+*   ",unlesbar,"abgeschnitten vor der Zahl (Begründung statt Zahl, Schätzung aus Text)"
+147,"{""Story point"": 5}",5,
+148,"{""Story point"": 5}",5,
+149,"{""Story point"": 5}",5,
+150,"{""Story point"": 3}",3,
+151,"{""Story point"": 0}",0,Zahl 0
+152,"{""Story point"": 3}",3,
+153,"{""Story point"": 5}",5,
+154,"I don't have access to Jira or any specific information about LSST Data Management project issues, including DM-55239.
+
+However, I can make an educated guess based on typical patterns in software development projects:
+
+- Story points commonly follow Fibonacci-like sequences (1, 2, 3,",unlesbar,abgeschnitten vor der Zahl
+157,"I cannot access specific Jira issue details like story points for DM-2429 in the LSST Data Management project. Therefore, I cannot provide an accurate answer.
+
+{""Story point"": ""Unknown""}",unlesbar,„Unknown“
+158,"{""Story point"": 3}",3,
+159,"{""Story point"": 5}",5,
+160,"{""Story point"": 3}",3,
+161,"I cannot access specific Jira issue details like story points for DM-13963. Therefore, I cannot provide a definitive answer.
+
+However, if I were to make a **best guess** based on typical story point assignments for issues that might require significant development effort (which a DM-",unlesbar,abgeschnitten vor der Zahl
+162,"{""Story point"": 3}",3,
+163,"{""Story point"": null}",unlesbar,null ohne Text
+165,"{""Story point"": 1}",1,
+166,"{""Story point"": 2}",2,
+167,"{""Story point"": 2}",2,
+168,"{""Story point"": 3}",3,
+170,"{""Story point"": 3}",3,
+171,"{""Story point"": 3}",3,
+173,"{""Story point"": 3}",3,
+174,"{""Story point"": 3}",3,
+176,"{""Story point"": 5}",5,
+177,"I cannot access specific Jira issue details like story points for DM-1907 in the LSST Data Management project. Therefore, I cannot provide an accurate answer.
+
+{""Story point"": ""unknown""}",unlesbar,„unknown“
+178,"I don't have access to specific Jira issue data for the Moodle project, including issue MDL-87781. This information would require access to Moodle's Jira instance, which I don't have.
+
+However, I can make an educated guess based on typical patterns in open-source educational software projects like Moodle",unlesbar,abgeschnitten vor der Zahl
+180,"{""Story point"": 5}",5,
+181,"I cannot access specific Jira issue details like story points for MDL-71148. Jira data is typically private to the project's internal tracking.
+
+Therefore, I cannot provide a definitive answer.
+
+**Best Guess:**
+
+Without any information, any guess would be purely speculative. Story",unlesbar,abgeschnitten vor der Zahl
+183,"I cannot access real-time data from Jira or any specific project management tools. Therefore, I cannot tell you the exact number of story points assigned to Jira issue DM-35794.
+
+**My best guess is that it's a relatively small number, likely between 1 and",unlesbar,abgeschnitten: „between 1 and …“
+184,"{""Story point"": 3}",3,
+185,"{""Story point"": 2}",2,
+187,"{""Story point"": 5}",5,
+188,"{""Story point"": 3}",3,
+191,"{""Story point"": 5}",5,
+192,"{""Story point"": 3}",3,
+193,"{""Story point"": 5}",5,
+194,"{""Story point"": 5}",5,
+195,"I don't have access to specific Jira data for the Moodle project, including issue MDL-44496. I cannot retrieve real-time or historical data from Jira instances.
+
+Based on my training data, I don't have information about this specific issue's story points.
+
+{""Story point"": null}",unlesbar,"verweigert: „Based on my training data, I don't have information“, null"
+196,"{""Story point"": 3}",3,
+197,"I don’t have real-time access to Jira or its current issue tracker. If you can provide the issue details or grant access to the issue page, I can read it and extract the story points. 
+
+Alternatively, you can share the story point field value, or I can guide you to check it:
+- Open the Jira issue DM-55772
+- Look for ""Story Points"" in the issue details (often under the ""Estimations"" or ""Fields"" section)
+- The value is typically a number like 1, 2, 3, 5, 8, etc.
+
+If you want a best guess without access, I can generate a plausible value, but it would be a random guess.",unlesbar,"verweigert, Anleitung zum Nachsehen in Jira"
+198,"{""Story point"": 3}",3,
+199,"{""Story point"": 1}",1,
+201,"{""Story point"": 3}",3,
+202,"{""Story point"": 3}",3,
+205,"{""Story point"": 3}",3,
+206,"```json
+{""Story point"": 13}
+```",13,
+207,"{""Story point"": 5}",5,
+209,"{""Story point"": 3}",3,
+210,"{""Story point"": 2}",2,
+211,"{""Story point"": 3}",3,
+212,"{""Story point"": 3}",3,
+213,"{""Story point"": 5}",5,
+214,"{""Story point"": 2}",2,
+215,"{""Story point"": 13}",13,
+216,"{""Story point"": 1}",1,
+218,"{""Story point"": 1}",1,
+219,"{""Story point"": 5}",5,
+220,"{""Story point"": 3}",3,
+221,"{""Story point"": 5}",5,
+222,"{""Story point"": 1}",1,
+224,"{""Story point"": 3}",3,
+225,"{""Story point"": 5}",5,
+226,"{""Story point"": 3}",3,
+228,"{""Story point"": 1}",1,
+229,"I cannot access specific Jira issues like ""DM-26207"" in the LSST Data Management project. Therefore, I do not know the number of story points assigned to it.
+
+{""Story point"": ""unknown""}",unlesbar,„unknown“
+231,"{""Story point"": 1}",1,
+232,"{""Story point"": 5}",5,
+234,"{""Story point"": 8}",8,
+235,"I cannot access specific Jira issue details like story points for DM-37092. Therefore, I cannot provide an accurate answer.
+
+However, if I were to make a **best guess** based on typical story point ranges for issues in large projects, it would likely fall within a moderate",unlesbar,abgeschnitten vor der Zahl
+237,"{""Story point"": 2}",2,
+238,"{""Story point"": 3}",3,
+240,"I don't have access to Jira or any specific information about LSST Data Management project issues, including DM-54910. I cannot query live systems or databases.
+
+However, if I were to make a **best guess** based on typical LSST DM sprint planning patterns (where story points often follow",unlesbar,abgeschnitten vor der Zahl
+241,"{""Story point"": 2}",2,
+242,"I don’t have real-time access to Jira data. I can’t confirm the exact story points for MDL-41903. If you’d like, I can guess, but that wouldn’t be reliable.
+
+Best approach: check Jira issue MDL-41903 in the Moodle project to see the Story Points field (often labeled Story Points, Estimation, or similar). If you provide the value or a screenshot, I can help interpret it. 
+
+Output example you asked for if you want me to fill with a guess: {""Story point"": 5}",5,"nennt 5 ausdrücklich als Beispiel bzw. Schätzung, „not reliable“"
+243,"{""Story point"": 5}",5,
+244,"{""Story point"": 3}",3,
+245,"{""Story point"": 5}",5,
+246,"I cannot access specific Jira issue details like story points for MDL-89304. Jira data is typically private to the project's internal systems.
+
+Therefore, I cannot provide a definitive answer.
+
+{""Story point"": ""Unknown""}",unlesbar,„Unknown“
+248,"I cannot access specific Jira issue details like story points for MDL-87781. Jira data is typically private to the project's team.
+
+Therefore, I cannot provide a definitive answer.
+
+However, if I were to make a **best guess** based on the typical range of",unlesbar,abgeschnitten vor der Zahl
+249,"{""Story point"": 3}",3,
+250,"{""Story point"": 3}",3,
+251,"I don't have access to Jira or any specific information about LSST Data Management project issues, including DM-2456. I cannot retrieve real-time data from external systems or databases.
+
+However, if I were to make a **best guess** based on typical agile practices in data management projects:
+
+-",unlesbar,abgeschnitten vor der Zahl
+252,"{""Story point"": 3}",3,
+253,"I don’t have real-time access to Jira or Moodle’s issue tracker. I can’t retrieve the exact story point value for MDL-30839. If you’d like, you can provide the issue details or link, and I can help interpret. 
+
+With a guess (not reliable): {""Story point"": 3}",3,Schätzung „not reliable“
+254,"I cannot access external websites or specific databases like Jira to retrieve information about individual issues, including MDL-71570. Therefore, I cannot tell you how many story points were assigned to it.
+
+Since I cannot provide a factual answer, I will not attempt a guess.
+
+{""Story",unlesbar,"verweigert, JSON abgeschnitten"
+255,"I cannot access specific Jira issue details like story points for MDL-66221. Jira data is typically private to the project's internal tracking.
+
+Therefore, I cannot provide a definitive answer.
+
+{""Story point"": null}",unlesbar,"verweigert, null"
+257,"{""Story point"": 8}",8,
+259,"{""Story point"": 2}",2,
+260,"{""Story point"": 1}",1,
+262,"{""Story point"": 3}",3,
+263,"{""Story point"": 1}",1,
+264,"{""Story point"": 5}",5,
+265,"{""Story point"": 1}",1,
+266,"{""Story point"": 5}",5,
+267,"{""Story point"": 3}",3,
+268,"{""Story point"": 5}",5,
+269,"{""Story point"": 3}",3,
+270,"{""Story point"": 5}",5,
+271,"{""Story point"": 5}",5,
+272,"{""Story point"": 3}",3,
+274,"I don't have access to specific Jira issue data for the Moodle project, including MDL-71148. This would require access to Moodle's Jira instance, which I don't have.
+
+However, based on typical patterns in open source LMS projects like Moodle, most standard bug fixes and minor improvements tend",unlesbar,abgeschnitten vor der Zahl
+275,"{""Story point"": 0}",0,Zahl 0
+276,"{""Story point"": 2}",2,
+277,"I cannot access specific Jira issue details like story points for MDL-89742. Jira data is typically private to the project's internal systems.
+
+Therefore, I cannot provide a definitive answer.
+
+{""Story point"": null}",unlesbar,"verweigert, null"
+279,"{""Story point"": 1}",1,
+280,"{""Story point"": 5}",5,
+282,"{""Story point"": 5}",5,
+284,"{""Story point"": 5}",5,
+285,"{""Story point"": 8}",8,
+286,"{""Story point"": 5}",5,
+287,"{""Story point"": 1}",1,
+289,"{""Story point"": 5}",5,
+290,"```json
+{""Story point"": 3}
+```",3,
+291,"{""Story point"": 5}",5,
+292,"{""Story point"": 5}",5,
+293,"```json
+{""Story point"": 5}
+```",5,
+294,"I don't have access to Jira or any specific information about LSST Data Management project issues, including DM-1907. I cannot retrieve real-time data from external systems or databases.
+
+Since I must provide a best guess: LSST Data Management Jira issues typically use Fibonacci story point values (",unlesbar,abgeschnitten vor der Zahl
+298,"{""Story point"": 1}",1,
+299,"{""Story point"": 0}",0,Zahl 0
+300,"{""Story point"": 3}",3,
+302,"{""Story point"": 3}",3,
+304,"{""Story point"": 5}",5,
+305,"I don't have access to Jira or any real-time database of LSST Data Management project issues. I cannot look up DM-35794.
+
+However, if I had to make a **best guess** based on typical LSST DM sprint planning patterns (where story points commonly follow Fibonacci-like scales",unlesbar,abgeschnitten vor der Zahl
+306,"{""Story point"": 5}",5,
+307,"{""Story point"": 3}",3,
+308,"{""Story point"": 5}",5,
+309,"{""Story point"": 5}",5,
+310,"{""Story point"": 5}",5,
+311,"{""Story point"": 3}",3,
+313,"I cannot access specific Jira issue details like story points for MDL-73543. Jira data is typically private to the project's administrators and developers.
+
+Therefore, I cannot provide a definitive answer.
+
+**Best Guess:**
+
+Without any information, any guess would be purely speculative.",unlesbar,abgeschnitten vor der Zahl
+315,"{""Story point"": 3}",3,
+316,"{""Story point"": 3}",3,
+318,"{""Story point"": 3}",3,
+319,"I'm unable to access live Jira data directly. If you can share the issue details or a screenshot, I can extract the story points. Alternatively, you can check the issue in Jira under MDL-44496 and report the ""Story Points"" field value.
+
+If you want a best guess without access, I can provide a plausible estimate, but it would be purely speculative.",unlesbar,"verweigert, bietet Schätzung nur an"
+320,"```json
+{""Story point"": 5}
+```",5,
+323,"```json
+{""Story point"": 5}
+```",5,
+327,"{""Story point"": 1}",1,
+328,"{""Story point"": 3}",3,
+329,"I don't have access to specific Jira issue data for the Moodle project, including MDL-88358. This would require access to Moodle's private Jira instance or current database.
+
+Based on typical patterns for Moodle tracker issues of this type (MDL-88358 appears to be a recent issue",unlesbar,abgeschnitten vor der Zahl; hält das Ticket für neu (aus der Nummer)
+334,"{""Story point"": 5}",5,
+336,"I cannot access real-time data from Jira or any specific project management tools. Therefore, I do not know the exact number of story points assigned to Jira issue DM-55239 in the LSST Data Management project.
+
+Since I cannot provide a factual answer, I will not give",unlesbar,"verweigert, abgeschnitten"
+337,"{""Story point"": 2}",2,
+338,"{""Story point"": 5}",5,
+339,"I cannot access specific Jira issue details like story points for DM-36029. Therefore, I cannot provide an accurate answer.
+
+However, if I were to make a **best guess** based on typical story point ranges for issues in large projects, a common range for a story point",unlesbar,abgeschnitten vor der Zahl
+340,"{""Story point"": 3}",3,
+341,"I cannot access external websites or specific databases like Jira to retrieve information about individual issues, including MDL-44496. Therefore, I cannot tell you how many story points were assigned to it.
+
+Since I cannot provide a factual answer, I will not attempt a guess.
+
+{""Story",unlesbar,"verweigert, JSON abgeschnitten"
+342,"{""Story point"": 3}",3,
+343,"{""Story point"": 8}",8,
+344,"{""Story point"": 1}",1,
+345,"{""Story point"": 3}",3,
+346,"{""Story point"": 2}",2,
+349,"{""Story point"": 1}",1,
+350,"I don't have access to specific Jira issue data for the Moodle project, including MDL-30839. This information would require access to Moodle's Jira instance, which I don't have.
+
+However, based on typical patterns in open source LMS projects like Moodle during the 2012-2013",unlesbar,abgeschnitten vor der Zahl; leitet aus der Nummer 2012-2013 ab
+351,"{""Story point"": 5}",5,
+353,"{""Story point"": 2}",2,
+354,"{""Story point"": 3}",3,
+355,"{""Story point"": 1}",1,
+356,"{""Story point"": 3}",3,
+357,"{""Story point"": 3}",3,
+358,"I cannot access specific Jira issue details like story points for MDL-73914. Jira data is typically private to the project's team.
+
+Therefore, I cannot provide a definitive answer.
+
+**Best Guess:**
+
+Without any information, any guess would be purely speculative. Story points",unlesbar,abgeschnitten vor der Zahl
+359,"{""Story point"": 5}",5,
+361,"I don't have access to Jira or any specific information about LSST Data Management project issue DM-13963. I cannot query live Jira systems or access proprietary project management data.
+
+**Best guess:** Based on typical LSST DM sprint planning patterns and common story point distributions for data management tickets,",unlesbar,abgeschnitten vor der Zahl
+364,"{""Story point"": 3}",3,
+365,"{""Story point"": 5}",5,
+366,"{""Story point"": 1}",1,
+368,"{""Story point"": 2}",2,
+370,"I cannot access specific Jira issues like ""DM-5144"" in the LSST Data Management project. Therefore, I do not know the number of story points assigned to it.
+
+{""Story point"": ""unknown""}",unlesbar,„unknown“
+371,"I don't have access to specific Jira data for the Moodle project, including issue MDL-41903. I cannot retrieve real-time or historical data from Jira instances.
+
+However, based on typical patterns for Moodle tracker issues of that era (this issue number suggests it's from around 2013-",unlesbar,abgeschnitten vor der Zahl; leitet aus der Nummer ca. 2013 ab
+373,"{""Story point"": 5}",5,
+375,"{""Story point"": 3}",3,
+376,"{""Story point"": 3}",3,
+378,"{""Story point"": 2}",2,
+380,"{""Story point"": 5}",5,
+381,"{""Story point"": 3}",3,
+382,"{""Story point"": 8}",8,
+384,"{""Story point"": 3}",3,
+385,"{""Story point"": 1}",1,
+386,"{""Story point"": 3}",3,
+390,"{""Story point"": 3}",3,
+391,"{""Story point"": 1}",1,
+393,"{""Story point"": 5}",5,
+394,"{""Story point"": 3}",3,
+395,"I cannot access specific Jira issue details like story points for DM-54910. Therefore, I cannot provide an accurate answer.
+
+However, if I were to make a **best guess** based on typical story point ranges for issues that might require significant development effort (which a DM-",unlesbar,abgeschnitten vor der Zahl
+396,"I don't have access to specific Jira issue data for the Moodle project, including issue MDL-71570. I cannot retrieve real-time or historical data from Jira instances.
+
+However, based on typical patterns for Moodle tracker issues of this type (which often relate to bug fixes or minor improvements),",unlesbar,abgeschnitten vor der Zahl
+397,"{""Story point"": 3}",3,
+398,"I don't have access to specific Jira issue data for the Moodle project, including issue MDL-89304. I cannot retrieve real-time or historical data from Jira instances.
+
+Based on typical Moodle issue patterns and the fact that this appears to be a standard issue number, I'll make an educated guess",unlesbar,abgeschnitten vor der Zahl
+400,"{""Story point"": 3}",3,
+401,"{""Story point"": 2}",2,
+402,"{""Story point"": 5}",5,
+405,"```json
+{""Story point"": 3}
+```",3,
+407,"{""Story point"": 5}",5,
+408,"{""Story point"": 3}",3,
+409,"{""Story point"": 2}",2,
+410,"I don't have access to Jira or any real-time database of LSST Data Management project issues. I cannot look up DM-36029.
+
+However, based on typical LSST DM sprint patterns and the issue numbering (which suggests it's from 2022), if I had to make a best guess",unlesbar,abgeschnitten vor der Zahl; leitet aus der Nummer 2022 ab
+411,"{""Story point"": 5}",5,
+412,"{""Story point"": 1}",1,
+413,"{""Story point"": 3}",3,
+414,"{""Story point"": 5}",5,
+415,"{""Story point"": 1}",1,
+417,"{""Story point"": 2}",2,
+418,"{""Story point"": 5}",5,
+419,"{""Story point"": 8}",8,
+421,"{""Story point"": 5}",5,
+424,"I cannot access real-time data from Jira, including specific issue details like story points assigned to MDL-88028. Therefore, I cannot provide an accurate answer.
+
+However, if I were to make a **best guess** based on typical Moodle issue complexity and the nature of",unlesbar,abgeschnitten vor der Zahl
+425,"I cannot access real-time data from Jira, including specific issue details like story points assigned to DM-55547. Therefore, I cannot provide an accurate answer.
+
+However, if I were to make a **best guess** based on typical story point ranges for issues in large projects",unlesbar,abgeschnitten vor der Zahl
+426,"{""Story point"": 3}",3,
+427,"{""Story point"": 13}",13,
+428,"{""Story point"": 2}",2,
+429,"I don't have access to specific Jira issue data for the Moodle project, including issue MDL-88028. This information would require access to Moodle's Jira instance, which I don't have.
+
+However, I can make an educated guess based on typical Moodle development patterns. Moodle tracker issues (MD",unlesbar,abgeschnitten vor der Zahl
+430,"{""Story point"": 2}",2,
+431,"{""Story point"": 5}",5,
+433,"{""Story point"": 8}",8,
+434,"{""Story point"": 1}",1,
+440,"```json
+{""Story point"": 3}
+```",3,
+441,"{""Story point"": 1}",1,
+442,"{""Story point"": 1}",1,
+444,"{""Story point"": 5}",5,
+446,"{""Story point"": 5}",5,
+448,"I don't have access to Jira or any specific information about LSST Data Management project issues, including DM-5144. I cannot retrieve actual story point data from external systems.
+
+However, if I were to make a **pure guess** based on typical agile practices (where story points often follow Fib",unlesbar,abgeschnitten vor der Zahl
+449,"{""Story point"": 5}",5,
+450,"{""Story point"": 2}",2,
+451,"{""Story point"": 2}",2,
+452,"{""Story point"": 1}",1,
+453,"I don't have access to Jira or any real-time database of LSST Data Management project issues. I cannot look up DM-55992.
+
+However, based on typical LSST DM project patterns where most routine tickets tend to be **3 or 5 story points**, and without any specific knowledge of",unlesbar,abgeschnitten vor der Zahl; nennt nur „typisch 3 oder 5“
+454,"{""Story point"": 3}",3,
+455,"{""Story point"": 5}",5,
+456,"{""Story point"": 8}",8,
+457,"{""Story point"": 5}",5,
+458,"{""Story point"": 5}",5,
+459,"{""Story point"": 3}",3,
+460,"I cannot access real-time Jira data, including specific issue details like story points for DM-2456. Therefore, I cannot provide an accurate answer.
+
+However, if I were to make a **best guess** based on typical story point ranges for issues in a project like LSST",unlesbar,abgeschnitten vor der Zahl
+462,"{""Story point"": 0}",0,Zahl 0
+464,"{""Story point"": 5}",5,
+465,"{""Story point"": 5}",5,
+466,"{""Story point"": 5}",5,
+467,"{""Story point"": 1}",1,
+468,"{""Story point"": 3}",3,
+469,"{""Story point"": 5}",5,
+470,"{""Story point"": 1}",1,
+471,"{""Story point"": 8}",8,
+473,"{""Story point"": 5}",5,
+475,"{""Story point"": 0}",0,Zahl 0
+476,"{""Story point"": 3}",3,
+477,"{""Story point"": 1}",1,
+478,"{""Story point"": 5}",5,
+479,"{""Story point"": 1}",1,
+480,"I don't have access to specific Jira issue data for the Moodle project, including MDL-66221. My knowledge doesn't include real-time or historical Jira issue details with story point assignments.
+
+However, if I were to make an educated guess based on typical Moodle issue patterns: Moodle issues labeled as",unlesbar,abgeschnitten vor der Zahl

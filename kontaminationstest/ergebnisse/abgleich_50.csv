@@ -1,0 +1,6 @@
+test,modell,key,stapel,hand,skript
+Test 3 Original,deepseek/deepseek-v3.2,MDL-89266,neu,,1.0
+Test 3 Original,google/gemini-2.5-flash-lite,MDL-89760,neu,,1.0
+Test 3 Original,moonshotai/kimi-k2-0905,MDL-88722,neu,2.0,0.0
+Test 3 Original,openai/gpt-5-nano,DM-11620,altB,3.0,99669.51
+Test 3 Umformulierung,google/gemini-2.5-flash-lite,DM-34721,altB,,3.0
